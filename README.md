@@ -19,6 +19,7 @@ A collection of four core Python projects built during the CodeAlpha Python Prog
    ```bash
    git clone [https://github.com/martha-shiva-kumar/codealpha_tasks.git](https://github.com/martha-shiva-kumar/codealpha_tasks.git)
    cd codealpha_tasks
+Run any task script directly using Python 3:
 python Task1_Hangman/hangman.py
 python Task2_StockPortfolio/stock_portfolio.py
 python Task3_Automation/automation.py
