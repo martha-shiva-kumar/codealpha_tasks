@@ -15,12 +15,20 @@ A collection of four core Python projects built during the CodeAlpha Python Prog
 * **Language:** Python 3 (Standard Library: `random`, `os`, `shutil`, `re`, `csv`)
 
 ## How to Run Locally
-1. Clone the repository:
+
+1. **Clone the repository:**
    ```bash
    git clone [https://github.com/martha-shiva-kumar/codealpha_tasks.git](https://github.com/martha-shiva-kumar/codealpha_tasks.git)
    cd codealpha_tasks
-Run any task script directly using Python 3:
+Run each task script individually using Python 3:
+# Task 1: Hangman Game
 python Task1_Hangman/hangman.py
+
+# Task 2: Stock Portfolio Tracker
 python Task2_StockPortfolio/stock_portfolio.py
+
+# Task 3: Task Automation
 python Task3_Automation/automation.py
+
+# Task 4: Basic Chatbot
 python Task4_Chatbot/chatbot.py
